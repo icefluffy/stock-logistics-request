@@ -22,8 +22,9 @@ msgstr ""
 #. module: stock_request
 #. odoo-python
 #: code:addons/stock_request/models/stock_move_line.py:0
-msgid "%(product_name)s : Transferred quantity %(product_qty)s %(product_uom)s"
-msgstr ""
+msgid ""
+"%(product_name)s : Transferred quantity %(product_qty)s %(product_uom)s"
+msgstr "%(product_name)s: übertragene Menge %(product_qty)s %(product_uom)s"
 
 #. module: stock_request
 #: model:ir.model.fields,field_description:stock_request.field_stock_request__message_needaction
@@ -49,7 +50,7 @@ msgstr "Aktivitäten"
 #: model:ir.model.fields,field_description:stock_request.field_stock_request_abstract__activity_exception_decoration
 #: model:ir.model.fields,field_description:stock_request.field_stock_request_order__activity_exception_decoration
 msgid "Activity Exception Decoration"
-msgstr ""
+msgstr "Aktivitätsausnahme-Dekoration"
 
 #. module: stock_request
 #: model:ir.model.fields,field_description:stock_request.field_stock_request__activity_state
@@ -63,13 +64,14 @@ msgstr "Aktivitätsstatus"
 #: model:ir.model.fields,field_description:stock_request.field_stock_request_abstract__activity_type_icon
 #: model:ir.model.fields,field_description:stock_request.field_stock_request_order__activity_type_icon
 msgid "Activity Type Icon"
-msgstr ""
+msgstr "Symbol des Aktivitätstyps"
 
 #. module: stock_request
 #: model_terms:ir.ui.view,arch_db:stock_request.res_config_settings_view_form
 msgid "Add State to Stock Request and Stock Request Orders if activated."
 msgstr ""
-"Füge Status der Anforderung und Anforderungsaufträgen hinzu, falls aktiviert."
+"Füge Status der Anforderung und Anforderungsaufträgen hinzu, falls "
+"aktiviert."
 
 #. module: stock_request
 #: model:ir.model.fields,field_description:stock_request.field_stock_request_allocation__allocated_product_qty
@@ -78,7 +80,6 @@ msgstr "Zugeordnete Menge"
 
 #. module: stock_request
 #: model_terms:ir.ui.view,arch_db:stock_request.res_config_settings_view_form
-#, fuzzy
 msgid "Allow All Locations Types"
 msgstr "Alle Lagerorttypen erlauben"
 
@@ -120,7 +121,7 @@ msgstr ""
 #. module: stock_request
 #: model_terms:ir.ui.view,arch_db:stock_request.res_config_settings_view_form
 msgid "By default, available stock is not used"
-msgstr ""
+msgstr "Standardmäßig wird der verfügbare Bestand nicht verwendet"
 
 #. module: stock_request
 #: model_terms:ir.ui.view,arch_db:stock_request.stock_request_order_form
@@ -139,14 +140,14 @@ msgstr "Abgebrochen"
 #: model:ir.model.fields,field_description:stock_request.field_stock_request__allowed_uom_categ_id
 #: model:ir.model.fields,field_description:stock_request.field_stock_request_abstract__allowed_uom_categ_id
 msgid "Category"
-msgstr ""
+msgstr "Kategorie"
 
 #. module: stock_request
 #: model:ir.model.fields,field_description:stock_request.field_res_company__stock_request_check_available_first
 #: model:ir.model.fields,field_description:stock_request.field_res_config_settings__stock_request_check_available_first
 #: model_terms:ir.ui.view,arch_db:stock_request.res_config_settings_view_form
 msgid "Check available stock first"
-msgstr ""
+msgstr "Zuerst verfügbaren Bestand prüfen"
 
 #. module: stock_request
 #: model_terms:ir.actions.act_window,help:stock_request.action_stock_request_form
@@ -155,7 +156,6 @@ msgstr "Klicken, um eine Bestandaanforderung zu stellen."
 
 #. module: stock_request
 #: model:ir.model,name:stock_request.model_res_company
-#, fuzzy
 msgid "Companies"
 msgstr "Unternehmen"
 
@@ -175,9 +175,8 @@ msgstr "Unternehmen muss mit Auftrag übereinstimmen"
 
 #. module: stock_request
 #: model:ir.model,name:stock_request.model_res_config_settings
-#, fuzzy
 msgid "Config Settings"
-msgstr "Einstellungen"
+msgstr "Konfigurationseinstellungen"
 
 #. module: stock_request
 #: model_terms:ir.ui.view,arch_db:stock_request.stock_request_order_form
@@ -192,6 +191,8 @@ msgid ""
 "Conversion between Units of Measure can only occur if they belong to the "
 "same category. The conversion will be made based on the ratios."
 msgstr ""
+"Eine Umrechnung zwischen Maßeinheiten ist nur möglich, wenn sie zur selben "
+"Kategorie gehören. Die Umrechnung erfolgt anhand der Verhältnisse."
 
 #. module: stock_request
 #: model:ir.model.fields,field_description:stock_request.field_stock_request__create_uid
@@ -209,9 +210,8 @@ msgstr "Angelegt am"
 
 #. module: stock_request
 #: model_terms:ir.ui.view,arch_db:stock_request.stock_request_search
-#, fuzzy
 msgid "Current requests"
-msgstr "Bestandsanforderungen"
+msgstr "Aktuelle Anforderungen"
 
 #. module: stock_request
 #: model:ir.model.fields,help:stock_request.field_stock_request__expected_date
@@ -263,7 +263,7 @@ msgstr "Aktiviere Anforderungs-Kanbankarten"
 #. module: stock_request
 #: model_terms:ir.ui.view,arch_db:stock_request.res_config_settings_view_form
 msgid "Enable Stock Requests for Manufacturing"
-msgstr ""
+msgstr "Bestandsanforderungen für die Fertigung aktivieren"
 
 #. module: stock_request
 #: model_terms:ir.ui.view,arch_db:stock_request.res_config_settings_view_form
@@ -291,7 +291,7 @@ msgstr "Voraussichtliches Datum muss mit Auftrag übereinstimmen"
 #: model_terms:ir.ui.view,arch_db:stock_request.stock_request_order_search
 #: model_terms:ir.ui.view,arch_db:stock_request.stock_request_search
 msgid "Finished"
-msgstr ""
+msgstr "Abgeschlossen"
 
 #. module: stock_request
 #: model:ir.model.fields,field_description:stock_request.field_stock_request__message_follower_ids
@@ -312,7 +312,7 @@ msgstr "Follower (Partner)"
 #: model:ir.model.fields,help:stock_request.field_stock_request_abstract__activity_type_icon
 #: model:ir.model.fields,help:stock_request.field_stock_request_order__activity_type_icon
 msgid "Font awesome icon e.g. fa-tasks"
-msgstr ""
+msgstr "Font-Awesome-Symbol, z. B. fa-tasks"
 
 #. module: stock_request
 #: model_terms:ir.ui.view,arch_db:stock_request.stock_request_order_search
@@ -330,7 +330,7 @@ msgstr "Gruppiere Anforderungs-Aufträge"
 #: model:ir.model.fields,field_description:stock_request.field_stock_request_abstract__has_message
 #: model:ir.model.fields,field_description:stock_request.field_stock_request_order__has_message
 msgid "Has Message"
-msgstr ""
+msgstr "Hat Nachricht"
 
 #. module: stock_request
 #: model:ir.model.fields,field_description:stock_request.field_stock_request__id
@@ -344,14 +344,14 @@ msgstr "ID"
 #: model:ir.model.fields,field_description:stock_request.field_stock_request_abstract__activity_exception_icon
 #: model:ir.model.fields,field_description:stock_request.field_stock_request_order__activity_exception_icon
 msgid "Icon"
-msgstr ""
+msgstr "Symbol"
 
 #. module: stock_request
 #: model:ir.model.fields,help:stock_request.field_stock_request__activity_exception_icon
 #: model:ir.model.fields,help:stock_request.field_stock_request_abstract__activity_exception_icon
 #: model:ir.model.fields,help:stock_request.field_stock_request_order__activity_exception_icon
 msgid "Icon to indicate an exception activity."
-msgstr ""
+msgstr "Symbol für eine Ausnahmeaktivität."
 
 #. module: stock_request
 #: model:ir.model.fields,help:stock_request.field_stock_request__message_needaction
@@ -362,22 +362,24 @@ msgstr "Wenn angehakt, erfordern neue Meldungen Ihre Aufmerksamkeit."
 
 #. module: stock_request
 #: model:ir.model.fields,help:stock_request.field_stock_request__message_has_error
+#: model:ir.model.fields,help:stock_request.field_stock_request__message_has_sms_error
 #: model:ir.model.fields,help:stock_request.field_stock_request_abstract__message_has_error
+#: model:ir.model.fields,help:stock_request.field_stock_request_abstract__message_has_sms_error
 #: model:ir.model.fields,help:stock_request.field_stock_request_order__message_has_error
+#: model:ir.model.fields,help:stock_request.field_stock_request_order__message_has_sms_error
 msgid "If checked, some messages have a delivery error."
 msgstr "Wenn angehakt, haben Meldungen einen Zustellfehler."
 
 #. module: stock_request
 #: model_terms:ir.ui.view,arch_db:stock_request.stock_request_order_search
 #: model_terms:ir.ui.view,arch_db:stock_request.stock_request_search
-#, fuzzy
 msgid "In Progress"
 msgstr "In Bearbeitung"
 
 #. module: stock_request
 #: model:ir.model.fields.selection,name:stock_request.selection__stock_request__state__open
 msgid "In progress"
-msgstr ""
+msgstr "In Bearbeitung"
 
 #. module: stock_request
 #: model:ir.model,name:stock_request.model_stock_location
@@ -438,7 +440,7 @@ msgstr "Lagerplatz muss dem des Auftrags entsprechen"
 #. module: stock_request
 #: model_terms:ir.ui.view,arch_db:stock_request.res_config_settings_view_form
 msgid "Manufacturing"
-msgstr ""
+msgstr "Fertigung"
 
 #. module: stock_request
 #: model:ir.ui.menu,name:stock_request.menu_stock_request_master_data
@@ -477,7 +479,7 @@ msgstr ""
 #: model:ir.model.fields,field_description:stock_request.field_stock_request_abstract__my_activity_date_deadline
 #: model:ir.model.fields,field_description:stock_request.field_stock_request_order__my_activity_date_deadline
 msgid "My Activity Deadline"
-msgstr ""
+msgstr "Frist meiner Aktivität"
 
 #. module: stock_request
 #: model:ir.model.fields,field_description:stock_request.field_stock_request__name
@@ -488,7 +490,6 @@ msgstr "Bezeichnung"
 
 #. module: stock_request
 #: model:ir.model.constraint,message:stock_request.constraint_stock_request_abstract_name_uniq
-#: model:ir.model.constraint,message:stock_request.constraint_stock_request_kanban_name_uniq
 msgid "Name must be unique"
 msgstr "Der Name muss einzigartig sein"
 
@@ -524,16 +525,15 @@ msgstr "Anzahl der Handlungen"
 #: model:ir.model.fields,field_description:stock_request.field_stock_request__message_has_error_counter
 #: model:ir.model.fields,field_description:stock_request.field_stock_request_abstract__message_has_error_counter
 #: model:ir.model.fields,field_description:stock_request.field_stock_request_order__message_has_error_counter
-#, fuzzy
 msgid "Number of errors"
-msgstr "Fehleranzahl"
+msgstr "Anzahl der Fehler"
 
 #. module: stock_request
 #: model:ir.model.fields,help:stock_request.field_stock_request__message_needaction_counter
 #: model:ir.model.fields,help:stock_request.field_stock_request_abstract__message_needaction_counter
 #: model:ir.model.fields,help:stock_request.field_stock_request_order__message_needaction_counter
 msgid "Number of messages requiring action"
-msgstr ""
+msgstr "Anzahl der Nachrichten, die eine Aktion erfordern"
 
 #. module: stock_request
 #: model:ir.model.fields,help:stock_request.field_stock_request__message_has_error_counter
@@ -566,7 +566,6 @@ msgstr "Vorgänge"
 
 #. module: stock_request
 #: model:ir.model.fields,field_description:stock_request.field_stock_request__order_id
-#, fuzzy
 msgid "Order"
 msgstr "Auftrag"
 
@@ -622,7 +621,7 @@ msgstr "Einkäufe"
 #. module: stock_request
 #: model:ir.model.fields,field_description:stock_request.field_stock_request__qty_cancelled
 msgid "Qty Cancelled"
-msgstr ""
+msgstr "Menge storniert"
 
 #. module: stock_request
 #: model:ir.model.fields,field_description:stock_request.field_stock_request__qty_done
@@ -643,7 +642,7 @@ msgstr "Menge"
 #. module: stock_request
 #: model:ir.model.fields,help:stock_request.field_stock_request__qty_cancelled
 msgid "Quantity cancelled"
-msgstr ""
+msgstr "Stornierte Menge"
 
 #. module: stock_request
 #: model:ir.model.fields,help:stock_request.field_stock_request__qty_done
@@ -664,8 +663,8 @@ msgstr "Menge in Vorgabe-ME des Produkts"
 #. module: stock_request
 #: model:ir.model.fields,help:stock_request.field_stock_request_allocation__requested_product_uom_qty
 msgid ""
-"Quantity of the stock request allocated to the stock move, in the UoM of the "
-"Stock Request"
+"Quantity of the stock request allocated to the stock move, in the UoM of the"
+" Stock Request"
 msgstr ""
 "Menge der Anforderung, die der Lagerbuchung zugeschrieben ist, in ME der "
 "Bestandsanforderung"
@@ -694,8 +693,10 @@ msgstr "Ist-Menge"
 #. module: stock_request
 #. odoo-python
 #: code:addons/stock_request/models/stock_move_line.py:0
-msgid "Receipt confirmation %(picking_name)s for your Request %(request_name)s"
+msgid ""
+"Receipt confirmation %(picking_name)s for your Request %(request_name)s"
 msgstr ""
+"Empfangsbestätigung %(picking_name)s für Ihre Anforderung %(request_name)s"
 
 #. module: stock_request
 #: model:ir.model.fields.selection,name:stock_request.selection__stock_request__picking_policy__one
@@ -712,15 +713,14 @@ msgstr "Jedes Produkt bei Verfügbarkeit erhalten"
 #. module: stock_request
 #: model:ir.actions.server,name:stock_request.action_template_generate_stock_request_orders
 #: model:ir.actions.server,name:stock_request.action_variant_generate_stock_request_orders
-#, fuzzy
 msgid "Request Stock"
-msgstr "Ware anfordern"
+msgstr "Bestand anfordern"
 
 #. module: stock_request
 #: model:ir.model.fields,field_description:stock_request.field_stock_request__requested_by
 #: model:ir.model.fields,field_description:stock_request.field_stock_request_order__requested_by
 msgid "Requested By"
-msgstr ""
+msgstr "Angefordert von"
 
 #. module: stock_request
 #: model:ir.model.fields,field_description:stock_request.field_stock_request_allocation__requested_product_qty
@@ -871,7 +871,7 @@ msgstr "Anforderungs-Anwender"
 #. module: stock_request
 #: model:ir.model.fields,field_description:stock_request.field_res_config_settings__module_stock_request_mrp
 msgid "Stock Request for Manufacturing"
-msgstr ""
+msgstr "Bestandsanforderung für die Fertigung"
 
 #. module: stock_request
 #: model:ir.model.constraint,message:stock_request.constraint_stock_request_name_uniq
@@ -883,7 +883,7 @@ msgstr "Bezeichner der Anforderung muss eindeutig sein"
 #. odoo-python
 #: code:addons/stock_request/models/stock_request.py:0
 msgid "Stock Request product quantity cannot be negative."
-msgstr ""
+msgstr "Die Produktmenge der Bestandsanforderung darf nicht negativ sein."
 
 #. module: stock_request
 #. odoo-python
@@ -926,19 +926,17 @@ msgstr "Bestandsregel"
 #. module: stock_request
 #: model_terms:ir.ui.view,arch_db:stock_request.stock_request_order_form
 msgid "Stock request Order"
-msgstr ""
+msgstr "Bestandsanforderungsauftrag"
 
 #. module: stock_request
 #: model:ir.model.fields,field_description:stock_request.field_stock_request_order__stock_request_count
-#, fuzzy
 msgid "Stock requests"
 msgstr "Bestandsanforderungen"
 
 #. module: stock_request
 #: model:ir.model.fields,field_description:stock_request.field_res_config_settings__module_stock_request_submit
-#, fuzzy
 msgid "Submitted state in Stock Requests"
-msgstr "Klicken, um eine Bestandaanforderung zu stellen."
+msgstr "Status Übermittelt in Bestandsanforderungen"
 
 #. module: stock_request
 #. odoo-python
@@ -946,12 +944,17 @@ msgstr "Klicken, um eine Bestandaanforderung zu stellen."
 #: code:addons/stock_request/models/stock_request_order.py:0
 msgid "The company of the stock request must match with that of the location."
 msgstr ""
+"Das Unternehmen der Bestandsanforderung muss mit dem des Lagerorts "
+"übereinstimmen."
 
 #. module: stock_request
 #. odoo-python
 #: code:addons/stock_request/models/stock_request_order.py:0
-msgid "The company of the stock request must match with that of the warehouse."
+msgid ""
+"The company of the stock request must match with that of the warehouse."
 msgstr ""
+"Das Unternehmen der Bestandsanforderung muss mit dem des Lagers "
+"übereinstimmen."
 
 #. module: stock_request
 #. odoo-python
@@ -960,23 +963,26 @@ msgid ""
 "The following requested items from Stock Request %(request_name)s have now "
 "been received in %(location_name)s using Picking %(picking_name)s:"
 msgstr ""
+"Die folgenden angeforderten Artikel der Bestandsanforderung %(request_name)s"
+" wurden mit der Lieferung %(picking_name)s in %(location_name)s empfangen:"
 
 #. module: stock_request
 #. odoo-python
 #: code:addons/stock_request/models/stock_request.py:0
 msgid "The picking policy must be equal to the order"
-msgstr ""
+msgstr "Die Versandregel muss mit dem Auftrag übereinstimmen"
 
 #. module: stock_request
 #: model:ir.model.fields,help:stock_request.field_stock_request_order__route_id
 msgid "The route related to a stock request order"
-msgstr ""
+msgstr "Die Route eines Bestandsanforderungsauftrags"
 
 #. module: stock_request
 #. odoo-python
 #: code:addons/stock_request/models/stock_request_order.py:0
 msgid "There should be at least one request item for confirming the order."
 msgstr ""
+"Zum Bestätigen des Auftrags ist mindestens eine Anforderungsposition nötig."
 
 #. module: stock_request
 #. odoo-python
@@ -987,7 +993,7 @@ msgstr "Diese Aktion kann nur im Kontext von Produkten ausgeführt werden"
 #. module: stock_request
 #: model:ir.model,name:stock_request.model_stock_picking
 msgid "Transfer"
-msgstr ""
+msgstr "Lieferung"
 
 #. module: stock_request
 #: model_terms:ir.ui.view,arch_db:stock_request.stock_request_order_form
@@ -1000,27 +1006,27 @@ msgstr "Umlagerungen"
 #: model:ir.model.fields,help:stock_request.field_stock_request_abstract__activity_exception_decoration
 #: model:ir.model.fields,help:stock_request.field_stock_request_order__activity_exception_decoration
 msgid "Type of the exception activity on record."
-msgstr ""
+msgstr "Typ der Ausnahmeaktivität im Datensatz."
 
 #. module: stock_request
 #: model:ir.model.fields,field_description:stock_request.field_stock_request_allocation__product_uom_id
 msgid "UoM"
-msgstr ""
+msgstr "ME"
 
 #. module: stock_request
 #: model_terms:ir.ui.view,arch_db:stock_request.res_config_settings_view_form
 msgid "Use Kanban cards for consumable products"
-msgstr ""
+msgstr "Kanbankarten für Verbrauchsprodukte verwenden"
 
 #. module: stock_request
 #: model_terms:ir.ui.view,arch_db:stock_request.res_config_settings_view_form
 msgid "Use Manufacturing Orders with Stock Requests"
-msgstr ""
+msgstr "Fertigungsaufträge mit Bestandsanforderungen verwenden"
 
 #. module: stock_request
 #: model_terms:ir.ui.view,arch_db:stock_request.res_config_settings_view_form
 msgid "Use Purchases with Stock Requests"
-msgstr ""
+msgstr "Einkäufe mit Bestandsanforderungen verwenden"
 
 #. module: stock_request
 #: model:ir.model,name:stock_request.model_stock_warehouse
@@ -1036,21 +1042,21 @@ msgstr "Warenlager"
 #. odoo-python
 #: code:addons/stock_request/models/stock_request.py:0
 msgid "Warehouse must be equal to the order"
-msgstr ""
+msgstr "Das Lager muss mit dem Auftrag übereinstimmen"
 
 #. module: stock_request
 #: model:ir.model.fields,field_description:stock_request.field_stock_request__website_message_ids
 #: model:ir.model.fields,field_description:stock_request.field_stock_request_abstract__website_message_ids
 #: model:ir.model.fields,field_description:stock_request.field_stock_request_order__website_message_ids
 msgid "Website Messages"
-msgstr ""
+msgstr "Website-Nachrichten"
 
 #. module: stock_request
 #: model:ir.model.fields,help:stock_request.field_stock_request__website_message_ids
 #: model:ir.model.fields,help:stock_request.field_stock_request_abstract__website_message_ids
 #: model:ir.model.fields,help:stock_request.field_stock_request_order__website_message_ids
 msgid "Website communication history"
-msgstr ""
+msgstr "Website-Kommunikationsverlauf"
 
 #. module: stock_request
 #. odoo-python
@@ -1059,6 +1065,8 @@ msgid ""
 "You cannot change the company of the location, as it is already assigned to "
 "stock request orders that belong to another company."
 msgstr ""
+"Sie können das Unternehmen des Lagerorts nicht ändern, da er bereits "
+"Bestandsanforderungsaufträgen eines anderen Unternehmens zugeordnet ist."
 
 #. module: stock_request
 #. odoo-python
@@ -1067,6 +1075,8 @@ msgid ""
 "You cannot change the company of the location, as it is already assigned to "
 "stock requests that belong to another company."
 msgstr ""
+"Sie können das Unternehmen des Lagerorts nicht ändern, da er bereits "
+"Bestandsanforderungen eines anderen Unternehmens zugeordnet ist."
 
 #. module: stock_request
 #. odoo-python
@@ -1075,46 +1085,60 @@ msgid ""
 "You cannot change the company of the route, as it is already assigned to "
 "stock requests that belong to another company."
 msgstr ""
+"Sie können das Unternehmen der Route nicht ändern, da sie bereits "
+"Bestandsanforderungen eines anderen Unternehmens zugeordnet ist."
 
 #. module: stock_request
 #. odoo-python
 #: code:addons/stock_request/models/stock_warehouse.py:0
 msgid ""
-"You cannot change the company of the warehouse, as it is already assigned to "
-"stock request orders that belong to another company."
+"You cannot change the company of the warehouse, as it is already assigned to"
+" stock request orders that belong to another company."
 msgstr ""
+"Sie können das Unternehmen des Lagers nicht ändern, da es bereits "
+"Bestandsanforderungsaufträgen eines anderen Unternehmens zugeordnet ist."
 
 #. module: stock_request
 #. odoo-python
 #: code:addons/stock_request/models/stock_warehouse.py:0
 msgid ""
-"You cannot change the company of the warehouse, as it is already assigned to "
-"stock requests that belong to another company."
+"You cannot change the company of the warehouse, as it is already assigned to"
+" stock requests that belong to another company."
 msgstr ""
+"Sie können das Unternehmen des Lagers nicht ändern, da es bereits "
+"Bestandsanforderungen eines anderen Unternehmens zugeordnet ist."
 
 #. module: stock_request
 #. odoo-python
 #: code:addons/stock_request/models/stock_request_abstract.py:0
 msgid "You have entered a location that is assigned to another company."
 msgstr ""
+"Sie haben einen Lagerort eingegeben, der einem anderen Unternehmen "
+"zugeordnet ist."
 
 #. module: stock_request
 #. odoo-python
 #: code:addons/stock_request/models/stock_request_abstract.py:0
 msgid "You have entered a product that is assigned to another company."
 msgstr ""
+"Sie haben ein Produkt eingegeben, das einem anderen Unternehmen zugeordnet "
+"ist."
 
 #. module: stock_request
 #. odoo-python
 #: code:addons/stock_request/models/stock_request_abstract.py:0
 msgid "You have entered a route that is assigned to another company."
 msgstr ""
+"Sie haben eine Route eingegeben, die einem anderen Unternehmen zugeordnet "
+"ist."
 
 #. module: stock_request
 #. odoo-python
 #: code:addons/stock_request/models/stock_request_abstract.py:0
 msgid "You have entered a warehouse that is assigned to another company."
 msgstr ""
+"Sie haben ein Lager eingegeben, das einem anderen Unternehmen zugeordnet "
+"ist."
 
 #. module: stock_request
 #. odoo-python
@@ -1126,9 +1150,22 @@ msgstr ""
 "Sie müssen eine Produktmengeneinheit aus der gleichen Kategorie, wie die "
 "Basismengeneinheit des Produkts, verwenden"
 
-#, fuzzy
+#. module: stock_request
+#: model:ir.model.fields,field_description:stock_request.field_stock_request__activity_calendar_event_id
+#: model:ir.model.fields,field_description:stock_request.field_stock_request_abstract__activity_calendar_event_id
+#: model:ir.model.fields,field_description:stock_request.field_stock_request_order__activity_calendar_event_id
+msgid "Next Activity Calendar Event"
+msgstr "Kalendereintrag der nächsten Aktivität"
+
+#. module: stock_request
+#: model:ir.model.fields,field_description:stock_request.field_stock_request__rating_ids
+#: model:ir.model.fields,field_description:stock_request.field_stock_request_abstract__rating_ids
+#: model:ir.model.fields,field_description:stock_request.field_stock_request_order__rating_ids
+msgid "Ratings"
+msgstr "Bewertungen"
+
 #~ msgid "SMS Delivery error"
-#~ msgstr "Meldungszustellfehler"
+#~ msgstr "SMS-Zustellfehler"
 
 #~ msgid "Last Modified on"
 #~ msgstr "Zuletzt geändert am"
@@ -1169,8 +1206,8 @@ msgstr ""
 
 #, python-format
 #~ msgid ""
-#~ "The following requested items from Stock Request %s have now been "
-#~ "received in %s using Picking %s:"
+#~ "The following requested items from Stock Request %s have now been received "
+#~ "in %s using Picking %s:"
 #~ msgstr ""
 #~ "Die folgenden Posten aus Anforderung %s sind nun eingegangen in %s unter "
 #~ "Kommissionierung %s:"

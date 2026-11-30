@@ -1,0 +1,52 @@
+#
+msgid ""
+msgstr "Language: de_DE\n"
+
+#. module: stock_request_picking_type
+#: model:ir.model.fields,field_description:stock_request_picking_type.field_stock_picking_type__count_sr_open
+msgid "In Progress"
+msgstr "In Bearbeitung"
+
+#. module: stock_request_picking_type
+#: model:ir.model.fields,field_description:stock_request_picking_type.field_stock_picking_type__count_sr_late
+msgid "Late"
+msgstr "Verspätet"
+
+#. module: stock_request_picking_type
+#: model:stock.picking.type,name:stock_request_picking_type.stock_request_order_wh_1
+msgid "My Company: Stock Requests"
+msgstr "Mein Unternehmen: Bestandsanforderungen"
+
+#. module: stock_request_picking_type
+#: model:ir.model.fields,field_description:stock_request_picking_type.field_stock_request_order__picking_type_id
+#: model_terms:ir.ui.view,arch_db:stock_request_picking_type.stock_request_order_search
+msgid "Operation Type"
+msgstr "Vorgangstyp"
+
+#. module: stock_request_picking_type
+#: model:ir.model,name:stock_request_picking_type.model_stock_picking_type
+msgid "Picking Type"
+msgstr "Lieferungstyp"
+
+#. module: stock_request_picking_type
+#: model:ir.model,name:stock_request_picking_type.model_stock_request_order
+#: model:ir.model.fields.selection,name:stock_request_picking_type.selection__stock_picking_type__code__stock_request_order
+msgid "Stock Request Order"
+msgstr "Bestandsanforderungsauftrag"
+
+#. module: stock_request_picking_type
+#: model:ir.actions.act_window,name:stock_request_picking_type.action_picking_dashboard
+#: model:ir.actions.act_window,name:stock_request_picking_type.action_stock_request_order_form
+#: model:ir.ui.menu,name:stock_request_picking_type.menu_stock_request_order
+msgid "Stock Request Orders"
+msgstr "Bestandsanforderungsaufträge"
+
+#. module: stock_request_picking_type
+#: model:ir.model.fields,field_description:stock_request_picking_type.field_stock_picking_type__count_sr_todo
+msgid "To Do"
+msgstr "Zu erledigen"
+
+#. module: stock_request_picking_type
+#: model:ir.model.fields,field_description:stock_request_picking_type.field_stock_picking_type__code
+msgid "Type of Operation"
+msgstr "Vorgangsart"
